@@ -1,10 +1,18 @@
 ## Overview  
-[Introduction](https://github.com/robert-watkins/senior-project/wiki/Introduction)  
+[Introduction]()  
 [Software]()  
 [Hardware]()  
 ## Getting Started  
 [Installing Odoo]()  
-## Implementation  
 [Installing Hardware]()  
 [Configuring Hardware]()  
 [Configuring Software]()  
+[Creating Custom Modules]()
+## Use  
+[Importing Inventory]()  
+[Staff Training]()  
+[Generating Reports]()  
+## Maintenance  
+[Replacing Raspberry Pi]()  
+[Replacing SD Card]()  
+[Software Updates]()
