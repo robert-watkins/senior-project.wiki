@@ -1,7 +1,7 @@
 ## Overview  
-[Introduction]()  
-[Software]()  
-[Hardware]()  
+[Home](https://github.com/robert-watkins/senior-project/wiki)  
+[Software](https://github.com/robert-watkins/senior-project/wiki/Software)  
+[Hardware](https://github.com/robert-watkins/senior-project/wiki/Hardware)  
 ## Getting Started  
 [Installing Odoo]()  
 [Installing Hardware]()  
