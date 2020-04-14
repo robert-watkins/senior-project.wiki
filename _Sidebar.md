@@ -10,7 +10,8 @@
 [Creating Custom Modules]()
 ## Use  
 [Importing Inventory]()  
-[Staff Training]()  
+[Staff Training - Checkout]()  
+[Staff Training - Membership]()  
 [Generating Reports]()  
 ## Maintenance  
 [Replacing Raspberry Pi]()  
