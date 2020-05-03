@@ -21,3 +21,14 @@ From the PoS dashboard select
 * All available payment methods will appear 
 * Select your payment method and enter amount received 
 * You are done with the first order 
+
+## Using Barcodes  
+
+If you would like to use a barcode scanner go ahead and from your interface select 
+
+* Point of Sale  
+* Configuration 
+* Point of Sale 
+* Select your PoS interface 
+* Under PoSBox / Hardware Proxy select Barcode Scanner  
+
